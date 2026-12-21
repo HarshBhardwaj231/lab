@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Student Entry</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:480px;margin:30px auto;padding:0 15px}
+label{display:block;margin-top:10px;font-weight:bold}
+input{width:100%;padding:8px;box-sizing:border-box}
+button{margin-top:15px;padding:10px 20px}
+</style></head><body>
+<h2>Student Master &amp; Marks</h2>
+<form action="save.php" method="post">
+<h3>Master details</h3>
+<label>Roll No</label><input type="number" name="roll_no" required>
+<label>Name</label><input type="text" name="name" required>
+<label>Email</label><input type="email" name="email">
+<label>Course</label><input type="text" name="course">
+<h3>Academic details (out of 100)</h3>
+<label>Subject 1</label><input type="number" name="subject1" min="0" max="100" required>
+<label>Subject 2</label><input type="number" name="subject2" min="0" max="100" required>
+<label>Subject 3</label><input type="number" name="subject3" min="0" max="100" required>
+<button type="submit">Save</button>
+</form>
+<p><a href="display.php">View all students</a></p>
+</body></html>

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Harsh Bhardwaj | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="logo">
+        <h2>Harsh Bhardwaj</h2>
+        <p>Full Stack Developer</p>
+      </div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#friend">Friend</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <!-- ABOUT SECTION -->
+      <section class="about" id="about">
+        <div class="profile-image">
+          <img src="assets/profile.jpg" alt="Harsh Bhardwaj" />
+        </div>
+
+        <div class="about-content">
+          <h2>ABOUT ME</h2>
+
+          <p>
+            Hi! I'm Harsh Bhardwaj, a Computer Science Student passionate about
+            building web applications and exploring AI technologies.
+          </p>
+
+          <p>I love turning ideas into real-world projects.</p>
+
+          <a href="assets/Harsh_Bhardwaj_Resume.pdf" download> Download CV </a>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- SKILLS AND PROJECTS -->
+      <section class="main-content">
+        <!-- SKILLS -->
+        <div class="skills" id="skills">
+          <h2>SKILLS</h2>
+
+          <div class="skills-box">
+            <ul>
+              <li>C++</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>SQL</li>
+              <li>Git & GitHub</li>
+              <li>Streamlit</li>
+              <li>Supabase</li>
+              <li>Data Structures & Algorithms</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="projects" id="projects">
+          <h2>PROJECTS</h2>
+
+          <!-- PROJECT 1: AEGIS PROMPTSHIELD -->
+          <div class="project-card">
+            <div class="project-image">
+              <span class="project-icon">🛡️</span>
+            </div>
+
+            <div class="project-details">
+              <h3>AEGIS – PromptShield</h3>
+
+              <p>
+                An AI security layer that detects and blocks malicious prompts,
+                prompt injection attempts, and attempts to extract sensitive
+                information using hybrid rule-based and machine-learning
+                detection.
+              </p>
+
+              <p class="technologies">
+                Technologies: Python, Streamlit, Machine Learning
+              </p>
+
+              <a
+                href="https://aegis-promptshield-o7vcqdhqvefpuudtvnphdf.streamlit.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+              </a>
+
+              &nbsp; | &nbsp;
+
+              <a
+                href="https://github.com/HarshBhardwaj231/AEGIS-PromptShield"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- PROJECT 2: SMARTLAB -->
+          <div class="project-card">
+            <div class="project-image">
+              <span class="project-icon">💻</span>
+            </div>
+
+            <div class="project-details">
+              <h3>SmartLab</h3>
+
+              <p>
+                A computer lab management system designed to monitor lab
+                computers, track system status, and manage IT assets and
+                maintenance.
+              </p>
+
+              <p class="technologies">Technologies: JavaScript, Supabase</p>
+
+              <a
+                href="https://smart-lab-drab.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+              </a>
+
+              &nbsp; | &nbsp;
+
+              <a
+                href="https://github.com/HarshBhardwaj231/SmartLab"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FRIEND DETAILS SECTION -->
+      <section
+        id="friend"
+        style="
+          max-width: 420px;
+          margin: 30px auto;
+          padding: 15px;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+        "
+      >
+        <h2>Friend's Details</h2>
+        <form id="friendForm">
+          <label for="fname">Name</label>
+          <input
+            type="text"
+            id="fname"
+            style="width: 100%; margin-bottom: 8px"
+          />
+          <label for="femail">Email</label>
+          <input
+            type="email"
+            id="femail"
+            style="width: 100%; margin-bottom: 8px"
+          />
+          <label for="fphone">Phone</label>
+          <input
+            type="text"
+            id="fphone"
+            style="width: 100%; margin-bottom: 8px"
+          />
+          <label for="fhobby">Hobby</label>
+          <input
+            type="text"
+            id="fhobby"
+            style="width: 100%; margin-bottom: 8px"
+          />
+          <button type="submit">Add Friend</button>
+          <button type="reset" id="clearBtn">Clear</button>
+        </form>
+        <ul id="friendList"></ul>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="contact" id="contact">
+        <h2>CONTACT ME</h2>
+
+        <form id="contactForm">
+          <div class="contact-fields">
+            <div class="form-group">
+              <label for="name">Name:</label>
+
+              <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message:</label>
+
+              <textarea
+                id="message"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Harsh Bhardwaj. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
