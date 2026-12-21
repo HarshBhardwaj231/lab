@@ -14,6 +14,7 @@
   a.card{display:block;background:#fff;border:1px solid #d8d8d8;border-radius:10px;padding:18px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
   a.card:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.12)}
   .num{display:inline-block;background:#2a5a9e;color:#fff;border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;font-size:14px;margin-bottom:8px}
+  .steps{float:right;font-size:12px;background:#e8eef7;color:#2a5a9e;border-radius:10px;padding:3px 9px;margin-top:2px}
   .card h3{margin:0 0 6px;font-size:18px}
   .card p{margin:0;font-size:14px;color:#555}
   footer{text-align:center;color:#777;font-size:13px;padding:20px}
@@ -22,32 +23,37 @@
 <body>
 <header>
   <h1>Cloud Lab Projects</h1>
-  <p>Harsh Bhardwaj &mdash; hosted on AWS EC2 (Apache + PHP + MariaDB)</p>
+  <p>Harsh Bhardwaj &mdash; hosted on AWS EC2 (Apache + PHP + MariaDB)<br>Steps 1 and 2: this page is served from an EC2 instance, reached by its public IP</p>
 </header>
 
 <div class="grid">
   <a class="card" href="index.html">
     <span class="num">1</span>
+    <span class="steps">Steps 3, 4, 5, 6</span>
     <h3>Portfolio</h3>
     <p>Resume page in HTML and CSS, with the friend details form and JavaScript events.</p>
   </a>
   <a class="card" href="xml_view.php">
     <span class="num">2</span>
+    <span class="steps">Step 7</span>
     <h3>XML + XSLT</h3>
     <p>Student data from students.xml shown as a table using XSLT.</p>
   </a>
   <a class="card" href="students.xml">
     <span class="num">3</span>
+    <span class="steps">Step 7</span>
     <h3>Raw XML</h3>
     <p>The students.xml source file.</p>
   </a>
   <a class="card" href="student_form.html">
     <span class="num">4</span>
+    <span class="steps">Steps 8, 9</span>
     <h3>Student Entry Form</h3>
     <p>Enter master and marks details. PHP saves them to MySQL and calculates the result.</p>
   </a>
   <a class="card" href="display.php">
     <span class="num">5</span>
+    <span class="steps">Step 10</span>
     <h3>Student Records</h3>
     <p>Master details and academic details tables from the database.</p>
   </a>
